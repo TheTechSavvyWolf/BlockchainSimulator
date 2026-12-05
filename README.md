@@ -41,3 +41,17 @@ Learning Objectives:
 - Understanding cryptographic hashing
 - Implementing basic blockchain validation
 - Connecting Java applications with SQLite databases
+
+Installation and Execution:
+Requirements: Java JDK 17 or later, SQLite JDBC Driver, Visual Studio Code or any Java-compatible IDE
+
+Running the Project:
+- Clone or download this repository.
+- Make sure Java JDK is installed.
+- Open the project folder in your terminal.
+- Compile the Java files using: javac -cp ".;sqlite-jdbc-3.54.1.0.jar" *.java
+- Run the application Using: java -cp ".;sqlite-jdbc-3.54.1.0.jar" Main
+- Note: The commands above are intended for Windows. On Linux or macOS, replace the semicolon (;) in the classpath with a colon (:).
+
+The SQLite JDBC driver allows the Java application to communicate with the SQLite database.
+
